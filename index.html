@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duta Solo E-Kasir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Halaman login (Desktop 1 + 2 pada desain) -->
+  <section id="view-login" class="login-wrap">
+    <div class="brand">
+      <div class="mark">DS</div>
+      <h1>Duta Solo<br>Sistem E-Kasir</h1>
+      <p class="tagline">Satu alur dari meja, dapur, kasir, sampai laporan.</p>
+      <ul>
+        <li>Pesanan pelayan langsung masuk ke dapur</li>
+        <li>Pembayaran dan struk dalam satu layar</li>
+        <li>Omzet dan menu terlaris untuk pemilik</li>
+      </ul>
+    </div>
+    <div class="login-panel">
+      <form id="loginForm" autocomplete="off">
+        <h2>Masuk</h2>
+        <p class="sub">Masukkan username dan password Anda.</p>
+        <label for="username">Username</label>
+        <input id="username" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" required>
+        <p id="loginErr" class="err" role="alert"></p>
+        <button class="btn" type="submit">Masuk</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Halaman aplikasi (pelayan, dapur, kasir) -->
+  <section id="view-app" class="hidden">
+    <header class="topbar">
+      <div class="logo">Duta Solo <small>E-Kasir</small></div>
+      <div class="user"><span id="userLabel"></span><button id="logout" class="btn-light">Keluar</button></div>
+    </header>
+    <main>
+      <nav id="tabs"></nav>
+      <div id="content"></div>
+    </main>
+  </section>
+
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
